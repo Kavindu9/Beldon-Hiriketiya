@@ -1,0 +1,94 @@
+/**
+ * Custom `@font-face` rules
+ *
+ * These will be added immediately before Tailwind’s `base` layer.
+ */
+/**
+ * Custom `@font-face` rules
+ *
+ * These will be added immediately before Tailwind’s `base` layer.
+ */
+
+
+ @font-face {
+    font-family: "GTSuperDisplay";
+    src: url("fonts/GT Super Display/GT Super Display Bold.ttf") format("truetype"),
+    url("fonts/GT Super Display Bold.woff") format("woff");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+ @font-face {
+    font-family: "GTSuperDisplay";
+    src: url("fonts/GT Super Display/GT Super Display Light.ttf") format("truetype"),
+    url("fonts/GT Super Display Light.woff") format("woff");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+ @font-face {
+    font-family: "GTSuperDisplay";
+    src: url("fonts/GT Super Display/GT Super Display Medium.ttf") format("truetype"),
+    url("fonts/GT Super Display Medium.woff") format("woff");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+ @font-face {
+    font-family: "GTSuperDisplay";
+    src: url("fonts/GT Super Display/GT Super Display Regular.ttf") format("truetype"),
+    url("fonts/GT Super Display Regular.woff") format("woff");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: "CerebriSansPro";
+    src: url("fonts/Cerebri Sans Pro/Cerebri Sans Pro Bold.woff") format("woff"),
+    url("fonts/Cerebri Sans Pro/Cerebri Sans Pro Bold.ttf") format("ttf");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "CerebriSansPro";
+    src: url("fonts/Cerebri Sans Pro/Cerebri Sans Pro Light.woff") format("woff"),
+    url("fonts/Cerebri Sans Pro/Cerebri Sans Pro Light.ttf") format("ttf");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "CerebriSansPro";
+    src: url("fonts/Cerebri Sans Pro/Cerebri Sans Pro SemiBold.woff") format("woff"),
+    url("fonts/Cerebri Sans Pro/Cerebri Sans Pro SemiBold.ttf") format("ttf");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "CerebriSansPro";
+    src: url("fonts/Cerebri Sans Pro/Cerebri Sans Pro Thin.woff") format("woff"),
+    url("fonts/Cerebri Sans Pro/Cerebri Sans Pro Thin.ttf") format("ttf");
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "CerebriSansPro";
+    src: url("fonts/Cerebri Sans Pro/Cerebri Sans Pro.woff") format("woff"),
+    url("fonts/Cerebri Sans Pro/Cerebri Sans Pro.ttf") format("ttf");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
